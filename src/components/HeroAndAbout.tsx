@@ -165,15 +165,15 @@ export function HeroAndAbout() {
                 <ScrollReveal animation="rotateIn" delay={200}>
                   <figure className="-rotate-2 bg-paper p-2.5 polaroid-shadow transition-transform duration-300 hover:rotate-0">
                     <img
-                      src={ASSETS.hackathonEvent}
-                      alt="Volunteering at a college hackathon"
+                      src={ASSETS.lakeSwimFloat}
+                      alt="Floating peacefully in the lake on a sunny day"
                       loading="lazy"
                       width={1280}
                       height={896}
                       className="aspect-[4/3] w-full object-cover"
                     />
                     <figcaption className="font-hand mt-2 text-center text-lg text-foreground">
-                      on-ground ops
+                      lake days
                     </figcaption>
                   </figure>
                 </ScrollReveal>
