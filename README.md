@@ -22,3 +22,5 @@ npm run dev
 npm run build
 npm run test
 ```
+
+<!-- Last verified sync: 2026-11-29 23:55:23 -->
