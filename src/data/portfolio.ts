@@ -4,6 +4,14 @@ import hackathonEvent from "@/assets/hackathon-event.jpg";
 import judoDojo from "@/assets/judo-dojo.jpg";
 import sketchbookArt from "@/assets/sketchbook-art.jpg";
 import schoolStage from "@/assets/school-stage.jpg";
+import lakeBoatsSunset from "@/assets/lake-boats-sunset.jpg.asset.json";
+import mountainOverlookSunset from "@/assets/mountain-overlook-sunset.jpg.asset.json";
+import zentangleNotebookSketch from "@/assets/zentangle-notebook-sketch.jpg.asset.json";
+import watercolorPinkFlower from "@/assets/watercolor-pink-flower.jpg.asset.json";
+import doodleJournalSketch from "@/assets/doodle-journal-sketch.jpg.asset.json";
+import scienceExhibitionTrophy from "@/assets/science-exhibition-trophy.jpg.asset.json";
+import scienceExhibitionProject from "@/assets/science-exhibition-project.jpg.asset.json";
+import judoBeltPresentation from "@/assets/judo-belt-presentation.jpg.asset.json";
 
 export const ASSETS = {
   profilePortrait,
@@ -118,12 +126,44 @@ export const DEFAULT_GALLERY_PHOTOS: GalleryPhoto[] = [
   {
     id: "trek-1",
     category: "trekking",
+    src: lakeBoatsSunset.url,
+    caption:
+      "Boats drifting across the lake as the sky turned orange — the quiet kind of evening you don't forget.",
+    note: "Lake sunset",
+  },
+  {
+    id: "trek-2",
+    category: "trekking",
+    src: mountainOverlookSunset.url,
+    caption:
+      "Reached the top just in time for sunset. Cold wind, warm light, and a view that made the climb worth it.",
+    note: "Summit stop",
+  },
+  {
+    id: "trek-3",
+    category: "trekking",
     src: trekkingMountains,
     caption: "Golden hour along a Sahyadri ridge trail — worth every early-morning step.",
     note: "Western Ghats",
   },
   {
     id: "school-1",
+    category: "school",
+    src: scienceExhibitionTrophy.url,
+    caption:
+      "First place at the Inter-School H-Ward Science Exhibition 2023–24 — the trophy that still sits on my desk.",
+    note: "1st Prize",
+  },
+  {
+    id: "school-2",
+    category: "school",
+    src: scienceExhibitionProject.url,
+    caption:
+      "Our 'Green Bharat Hub' model bus stop, presented to the judges at the science exhibition.",
+    note: "Science Exhibition",
+  },
+  {
+    id: "school-3",
     category: "school",
     src: schoolStage,
     caption: "Exhibition hall buzzing during the Inter-School H-Ward Science Exhibition.",
@@ -132,12 +172,43 @@ export const DEFAULT_GALLERY_PHOTOS: GalleryPhoto[] = [
   {
     id: "judo-1",
     category: "judo",
+    src: judoBeltPresentation.url,
+    caption:
+      "The day my yellow belt was tied on — the handshake, the mats, and every fall that got me here.",
+    note: "Shiai Judo Club",
+  },
+  {
+    id: "judo-2",
+    category: "judo",
     src: judoDojo,
     caption: "Quiet afternoon light on the tatami before inter-club competition prep.",
     note: "Shiai Judo Club",
   },
   {
     id: "sketch-1",
+    category: "sketches",
+    src: zentangleNotebookSketch.url,
+    caption:
+      "Zentangle patterns filled page by page until my hands slowed down and my head went quiet.",
+    note: "Ink on notebook",
+  },
+  {
+    id: "sketch-2",
+    category: "sketches",
+    src: watercolorPinkFlower.url,
+    caption: "One pink blossom in watercolour and ink — painted one petal at a time.",
+    note: "Watercolour & ink",
+  },
+  {
+    id: "sketch-3",
+    category: "sketches",
+    src: doodleJournalSketch.url,
+    caption:
+      "A page of doodles that spilled out of a box — tiny characters, silly sounds, and my usual sign-off.",
+    note: "Pen doodles",
+  },
+  {
+    id: "sketch-4",
     category: "sketches",
     src: sketchbookArt,
     caption: "Graphite mountain landscapes and botanical studies from my sketchbook.",
