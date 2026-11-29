@@ -10,8 +10,8 @@ export function ContactSection() {
             Let&apos;s Connect
           </p>
           <h2 className="font-display text-4xl font-extrabold leading-[1.02] tracking-tight sm:text-5xl">
-            HAVE SOMETHING IN MIND?{" "}
-            <span className="text-primary">LET&apos;S MAKE IT HAPPEN.</span>
+            THAT&apos;S MY STORY SO FAR.{" "}
+            <span className="text-primary">THE NEXT CHAPTER? LET&apos;S MAKE IT HAPPEN.</span>
           </h2>
           <p className="max-w-xl text-sm leading-relaxed text-ink-foreground/75 sm:text-base">
             The moment, the energy and the vibe that I felt will be something I will cherish. People
@@ -59,7 +59,7 @@ export function ContactSection() {
         <div className="mt-14 flex flex-wrap items-center justify-between gap-4 border-t border-ink-foreground/15 pt-6 text-xs text-ink-foreground/60">
           <p>© 2026 Aishwarya Todkar · Electronics &amp; Computer Science Engineering, FR.CRCE</p>
           <p className="font-hand text-xl text-primary">
-            That&apos;s my story so far. The next chapter? Let&apos;s make it happen.
+            Engraving my path to build my story ✦
           </p>
         </div>
       </div>
