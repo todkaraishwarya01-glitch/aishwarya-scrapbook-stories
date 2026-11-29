@@ -3,7 +3,7 @@ import { Menu, X } from "lucide-react";
 
 const NAV_LINKS = [
   { id: "about", label: "About" },
-  { id: "experience", label: "Experience" },
+  { id: "skills", label: "Skills" },
   { id: "achievements", label: "Achievements" },
   { id: "gallery", label: "Gallery" },
   { id: "contact", label: "Contact" },

@@ -1,8 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Navbar } from "@/components/Navbar";
 import { HeroAndAbout } from "@/components/HeroAndAbout";
-import { ExperienceAndSkills } from "@/components/ExperienceAndSkills";
-import { AchievementsSection, BeyondSection } from "@/components/AchievementsAndBeyond";
+import { SkillsSection } from "@/components/SkillsSection";
+import { AchievementsSection } from "@/components/AchievementsSection";
 import { GallerySection } from "@/components/GallerySection";
 import { ContactSection } from "@/components/ContactSection";
 
@@ -33,10 +33,9 @@ function Index() {
       <Navbar />
       <main>
         <HeroAndAbout />
-        <ExperienceAndSkills />
+        <SkillsSection />
         <AchievementsSection />
         <GallerySection />
-        <BeyondSection />
       </main>
       <ContactSection />
     </div>

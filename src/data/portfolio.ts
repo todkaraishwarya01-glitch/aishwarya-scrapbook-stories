@@ -14,82 +14,17 @@ export const ASSETS = {
   schoolStage,
 };
 
+export const CONTACT = {
+  email: "todkaraishwarya01@gmail.com",
+  phone: "+91 83694 43314",
+  linkedin: "https://www.linkedin.com/in/aishwarya-todkar-b51172423/",
+};
+
 export const HERO_HIGHLIGHTS = [
   "Event Organisation",
   "Operations & Coordination",
   "Leadership",
   "Creativity",
-];
-
-export interface ExperienceItem {
-  id: string;
-  title: string;
-  organisation: string;
-  tag: string;
-  image: string;
-  imageAlt: string;
-  points: string[];
-  note: string;
-}
-
-export const EXPERIENCES: ExperienceItem[] = [
-  {
-    id: "house-captain",
-    title: "House Captain",
-    organisation: "St. Teresa's Convent High School",
-    tag: "Leadership & Events",
-    image: schoolStage,
-    imageAlt: "School annual day and event hall",
-    points: [
-      "Leadership and team coordination across grades.",
-      "Organised Annual Day and Teachers' Day celebrations.",
-      "Coordinated multiple inter-house sports competitions.",
-      "Worked with students and teachers to ensure smooth event execution.",
-    ],
-    note: "Where I first fell in love with behind-the-scenes planning!",
-  },
-  {
-    id: "science-exhibition",
-    title: "Inter-School H-Ward Science Exhibition",
-    organisation: "Organising Team & 1st Place Winner",
-    tag: "Organising + Competition",
-    image: schoolStage,
-    imageAlt: "Science exhibition project displays",
-    points: [
-      "First year: Part of the organising team when the exhibition was hosted at my school.",
-      "Second year: Participated and secured First Place in the Senior Project category.",
-    ],
-    note: "Both sides of the table — running it & winning it.",
-  },
-  {
-    id: "bit-n-build",
-    title: "Bit N Build — GDG Hackathon Volunteer",
-    organisation: "Google Developer Group · FR.CRCE",
-    tag: "Live Event Operations",
-    image: hackathonEvent,
-    imageAlt: "Hackathon volunteers coordinating student teams",
-    points: [
-      "Volunteered at a high-energy technical hackathon.",
-      "Contributed to on-ground event operations and logistics.",
-      "Made announcements and communicated with participants.",
-      "Coordinated with fellow volunteers and handled unexpected situations live.",
-    ],
-    note: "Nothing beats the buzz of a live hackathon floor.",
-  },
-  {
-    id: "shiai-judo",
-    title: "Shiai Judo Club",
-    organisation: "Active Member & Competition Organiser",
-    tag: "Discipline & Teamwork",
-    image: judoDojo,
-    imageAlt: "Sunlit Judo dojo with tatami mats and judogi",
-    points: [
-      "Active involvement in Judo training and practice.",
-      "Helped organise inter-club Judo competitions.",
-      "Developed discipline, consistency, resilience and teamwork.",
-    ],
-    note: "Fall seven times, stand up eight.",
-  },
 ];
 
 export interface SkillItem {
