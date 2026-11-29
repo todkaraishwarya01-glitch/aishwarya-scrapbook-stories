@@ -1,8 +1,5 @@
 import { ArrowDownRight, Sparkles } from "lucide-react";
 import { ASSETS, HERO_HIGHLIGHTS } from "@/data/portfolio";
-import peacockPainting from "@/assets/peacock-painting.jpg.asset.json";
-import kalsubaiSummit from "@/assets/kalsubai-summit.jpg.asset.json";
-import scienceExhibitionAward from "@/assets/science-exhibition-award.jpg.asset.json";
 
 export function HeroAndAbout() {
   return (
@@ -146,25 +143,25 @@ export function HeroAndAbout() {
               <div className="grid grid-cols-2 gap-4">
                 <figure className="-rotate-2 bg-paper p-2.5 polaroid-shadow transition-transform duration-300 hover:rotate-0">
                   <img
-                    src={peacockPainting.url}
-                    alt="Colourful peacock painting in progress"
+                    src={ASSETS.hackathonEvent}
+                    alt="Volunteering at a college hackathon"
                     loading="lazy"
-                    width={1094}
-                    height={1435}
+                    width={1280}
+                    height={896}
                     className="aspect-[4/3] w-full object-cover"
                   />
                   <figcaption className="font-hand mt-2 text-center text-lg text-foreground">
-                    pencil &amp; paint
+                    on-ground ops
                   </figcaption>
                 </figure>
 
                 <figure className="mt-6 rotate-2 bg-paper p-2.5 polaroid-shadow transition-transform duration-300 hover:rotate-0">
                   <img
-                    src={kalsubaiSummit.url}
-                    alt="At the Kalsubai summit shrine with a friend"
+                    src={ASSETS.trekkingMountains}
+                    alt="Sahyadri mountain trekking trail"
                     loading="lazy"
                     width={1280}
-                    height={591}
+                    height={1024}
                     className="aspect-[4/3] w-full object-cover"
                   />
                   <figcaption className="font-hand mt-2 text-center text-lg text-foreground">
@@ -174,15 +171,15 @@ export function HeroAndAbout() {
 
                 <figure className="col-span-2 mx-auto w-4/5 -rotate-1 bg-paper p-2.5 polaroid-shadow transition-transform duration-300 hover:rotate-0">
                   <img
-                    src={scienceExhibitionAward.url}
-                    alt="Receiving the first-place award at the Inter-School Science Exhibition"
+                    src={ASSETS.sketchbookArt}
+                    alt="Pencil sketches and notebook"
                     loading="lazy"
                     width={1024}
-                    height={576}
+                    height={1024}
                     className="aspect-[16/9] w-full object-cover"
                   />
                   <figcaption className="font-hand mt-2 text-center text-lg text-foreground">
-                    winners&apos; stage
+                    sketchbooks &amp; quiet notes
                   </figcaption>
                 </figure>
               </div>
