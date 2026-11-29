@@ -1,7 +1,4 @@
 import profilePortrait from "@/assets/profile-portrait.jpg";
-import trekkingMountains from "@/assets/trekking-mountains.jpg";
-import hackathonEvent from "@/assets/hackathon-event.jpg";
-import sketchbookArt from "@/assets/sketchbook-art.jpg";
 import lakeBoatsSunset from "@/assets/lake-boats-sunset.jpg.asset.json";
 import mountainOverlookSunset from "@/assets/mountain-overlook-sunset.jpg.asset.json";
 import zentangleNotebookSketch from "@/assets/zentangle-notebook-sketch.jpg.asset.json";
@@ -13,9 +10,6 @@ import judoBeltPresentation from "@/assets/judo-belt-presentation.jpg.asset.json
 
 export const ASSETS = {
   profilePortrait,
-  trekkingMountains,
-  hackathonEvent,
-  sketchbookArt,
 };
 
 export const CONTACT = {
