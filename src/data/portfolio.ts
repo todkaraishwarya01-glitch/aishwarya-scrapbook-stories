@@ -48,9 +48,7 @@ export const SKILLS: SkillItem[] = [
   { name: "", detail: "Stepping up, taking ownership, and backing the team." },
   { name: "Public Speaking", detail: "Clear announcements and confident stage presence." },
   { name: "Communication", detail: "Bridging students, faculty, and participants effortlessly." },
-  { name: "Boots on the ground ", detail: "Calm, hands-on coordination when the room gets busy." },
-  { name: "Problem-solving Under Pressure", detail: "Quick thinking when live plans shift." },
-  { name: "Adaptability", detail: "Comfortable jumping into new roles and unfamiliar setups." },
+  { name: "Boots on the ground ", detail: "Calm, hands-on coordination when the room gets busy." },
   { name: "Creative Thinking", detail: "Fresh angles for themes, layouts, and experiences." },
   { name: "Turning thoughts into ink", detail: "Clear copy, reflections, and storytelling." },
 ];
