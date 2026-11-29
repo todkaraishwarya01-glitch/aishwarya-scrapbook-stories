@@ -10,7 +10,7 @@ import {
 } from "@/data/portfolio";
 
 const PHOTOS_KEY = "aishwarya_gallery_photos_v2";
-const WRITINGS_KEY = "aishwarya_gallery_writings_v2";
+const WRITINGS_KEY = "aishwarya_gallery_writings_v3";
 
 export function GallerySection() {
   const [activeCat, setActiveCat] = useState<GalleryCategory | "all">("all");

@@ -244,9 +244,9 @@ export const DEFAULT_WRITINGS: WritingEntry[] = [
   {
     id: "write-1",
     kind: "Original Writing",
-    title: "The Magic Happens Before the Doors Open",
+    title: "There is this weird comfort of being misunderstood",
     excerpt:
-      "Most people remember the applause when an event begins. I remember the quiet 7 AM hallway — taping signs, checking mics, and watching a room slowly come alive.",
+      "There is this weird comfort of being misunderstood.",
     note: "Personal journal note",
   },
   {
@@ -256,38 +256,6 @@ export const DEFAULT_WRITINGS: WritingEntry[] = [
     excerpt:
       "I can shake off everything as I write, my sorrows disappear, my courage is reborn.",
     note: "Anne Frank · Margin note",
-  },
-  {
-    id: "write-3",
-    kind: "Favourite Book",
-    title: "Atomic Habits",
-    excerpt:
-      "You do not rise to the level of your goals. You fall to the level of your systems. Getting 1% better every day counts.",
-    note: "James Clear",
-  },
-  {
-    id: "write-4",
-    kind: "Favourite Book",
-    title: "India 2020: A Vision for the New Millennium",
-    excerpt:
-      "A developed India by 2020 or even earlier is not a dream. It is a mission that can be accomplished.",
-    note: "Dr. A.P.J. Abdul Kalam",
-  },
-  {
-    id: "write-5",
-    kind: "Favourite Book",
-    title: "One by One",
-    excerpt:
-      "Six friends go into the woods. They don't all come out. A gripping psychological rollercoaster from start to finish.",
-    note: "Freida McFadden",
-  },
-  {
-    id: "write-6",
-    kind: "Favourite Book",
-    title: "The Wonderful Wizard of Oz",
-    excerpt:
-      "There is no place like home. The journey to the Emerald City taught me that what we seek is often inside us all along.",
-    note: "L. Frank Baum",
   },
 ];
 
