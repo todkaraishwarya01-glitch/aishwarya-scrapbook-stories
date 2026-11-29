@@ -1,9 +1,7 @@
 import profilePortrait from "@/assets/profile-portrait.jpg";
 import trekkingMountains from "@/assets/trekking-mountains.jpg";
 import hackathonEvent from "@/assets/hackathon-event.jpg";
-import judoDojo from "@/assets/judo-dojo.jpg";
 import sketchbookArt from "@/assets/sketchbook-art.jpg";
-import schoolStage from "@/assets/school-stage.jpg";
 import lakeBoatsSunset from "@/assets/lake-boats-sunset.jpg.asset.json";
 import mountainOverlookSunset from "@/assets/mountain-overlook-sunset.jpg.asset.json";
 import zentangleNotebookSketch from "@/assets/zentangle-notebook-sketch.jpg.asset.json";
@@ -17,9 +15,7 @@ export const ASSETS = {
   profilePortrait,
   trekkingMountains,
   hackathonEvent,
-  judoDojo,
   sketchbookArt,
-  schoolStage,
 };
 
 export const CONTACT = {
@@ -140,13 +136,6 @@ export const DEFAULT_GALLERY_PHOTOS: GalleryPhoto[] = [
     note: "Summit stop",
   },
   {
-    id: "trek-3",
-    category: "trekking",
-    src: trekkingMountains,
-    caption: "Golden hour along a Sahyadri ridge trail — worth every early-morning step.",
-    note: "Western Ghats",
-  },
-  {
     id: "school-1",
     category: "school",
     src: scienceExhibitionTrophy.url,
@@ -163,25 +152,11 @@ export const DEFAULT_GALLERY_PHOTOS: GalleryPhoto[] = [
     note: "Science Exhibition",
   },
   {
-    id: "school-3",
-    category: "school",
-    src: schoolStage,
-    caption: "Exhibition hall buzzing during the Inter-School H-Ward Science Exhibition.",
-    note: "St. Teresa's",
-  },
-  {
     id: "judo-1",
     category: "judo",
     src: judoBeltPresentation.url,
     caption:
       "The day my yellow belt was tied on — the handshake, the mats, and every fall that got me here.",
-    note: "Shiai Judo Club",
-  },
-  {
-    id: "judo-2",
-    category: "judo",
-    src: judoDojo,
-    caption: "Quiet afternoon light on the tatami before inter-club competition prep.",
     note: "Shiai Judo Club",
   },
   {
@@ -206,13 +181,6 @@ export const DEFAULT_GALLERY_PHOTOS: GalleryPhoto[] = [
     caption:
       "A page of doodles that spilled out of a box — tiny characters, silly sounds, and my usual sign-off.",
     note: "Pen doodles",
-  },
-  {
-    id: "sketch-4",
-    category: "sketches",
-    src: sketchbookArt,
-    caption: "Graphite mountain landscapes and botanical studies from my sketchbook.",
-    note: "Pencil on paper",
   },
 ];
 
