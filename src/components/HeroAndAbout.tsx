@@ -120,16 +120,10 @@ export function HeroAndAbout() {
                 Give me a stage and I&apos;m happy. Give me a mic and I&apos;m even happier.
               </p>
               <p>
-                Give me a stage and I&apos;m happy. Give me a mic and I&apos;m even happier.
-
-
                 It started at school, where being House Captain meant leading from the front: rallying the team on sports day and running the show at Annual Day and Teachers&apos; Day. Then came the Inter-School Science Exhibition, where I was on the organising team and also stepped up with my own project, which won first place. Planning the event and standing on the winners&apos; stage in the same week was a pretty good feeling.
 
 
                 Judo keeps me grounded. I&apos;ve learned to fall, get back up and go again. Trekking and travelling keep me curious, and when things slow down, I sketch, draw, write and read. More recently, I volunteered at the Bit N Build hackathon, where I was happiest in the thick of it.
-
-
-                Today I&apos;m a first-year engineering student who says yes first and figures it out along the way. The next challenge? Bring it on.
               </p>
               <p>
                 
