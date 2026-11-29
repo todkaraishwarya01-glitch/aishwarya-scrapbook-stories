@@ -1,5 +1,6 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { animate, stagger } from "animejs";
+import { BookOpen } from "lucide-react";
 import { ScrollReveal } from "./ScrollReveal";
 
 interface BookItem {
@@ -8,6 +9,7 @@ interface BookItem {
   isbn: string;
   note: string;
   tint: string;
+  coverUrl?: string;
 }
 
 const BOOKS: BookItem[] = [
@@ -19,11 +21,12 @@ const BOOKS: BookItem[] = [
     tint: "oklch(0.92 0.05 70)",
   },
   {
-    title: "India 2020: A Vision for the New Millennium",
+    title: "India 2020",
     author: "Dr. A.P.J. Abdul Kalam",
     isbn: "9780140280838",
     note: "Ignited my passion for engineering, purpose & building the future 🇮🇳",
     tint: "oklch(0.90 0.05 45)",
+    coverUrl: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=300&h=450&fit=crop",
   },
   {
     title: "The Diary of a Young Girl",
@@ -35,18 +38,55 @@ const BOOKS: BookItem[] = [
   {
     title: "The Wonderful Wizard of Oz",
     author: "L. Frank Baum",
-    isbn: "9780140366679",
+    isbn: "9780064400053",
     note: "A timeless tale of courage, heart & finding your way home 🌈",
     tint: "oklch(0.92 0.06 90)",
+    coverUrl: "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=300&h=450&fit=crop",
   },
   {
     title: "One by One",
     author: "Freida McFadden",
-    isbn: "9781464221194",
+    isbn: "9781728296210",
     note: "A pulse-pounding, stay-up-all-night psychological thriller 🌲",
     tint: "oklch(0.89 0.04 28)",
+    coverUrl: "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=300&h=450&fit=crop",
   },
 ];
+
+function BookCover({ book }: { book: BookItem }) {
+  const [hasError, setHasError] = useState(false);
+  const src = book.coverUrl || `https://covers.openlibrary.org/b/isbn/${book.isbn}-M.jpg`;
+
+  if (hasError) {
+    return (
+      <div
+        className="flex h-36 w-24 flex-shrink-0 flex-col items-center justify-between border border-foreground/15 p-2 text-center shadow-sm"
+        style={{ backgroundColor: book.tint }}
+      >
+        <BookOpen className="mt-1 h-5 w-5 text-primary" />
+        <span className="font-display line-clamp-3 text-[11px] font-extrabold leading-tight text-foreground">
+          {book.title}
+        </span>
+        <span className="font-hand text-xs text-muted-foreground">{book.author}</span>
+      </div>
+    );
+  }
+
+  return (
+    <div
+      className="h-36 w-24 flex-shrink-0 overflow-hidden border border-foreground/15 shadow-sm"
+      style={{ backgroundColor: book.tint }}
+    >
+      <img
+        src={src}
+        alt={`${book.title} by ${book.author}`}
+        loading="lazy"
+        onError={() => setHasError(true)}
+        className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+      />
+    </div>
+  );
+}
 
 export function BookshelfSection() {
   const shelfRef = useRef<HTMLDivElement>(null);
@@ -61,15 +101,15 @@ export function BookshelfSection() {
           const cards = el.querySelectorAll(".book-card");
           animate(cards, {
             opacity: [0, 1],
-            translateY: [32, 0],
-            delay: stagger(95, { start: 150 }),
-            duration: 700,
+            translateY: [24, 0],
+            delay: stagger(80, { start: 100 }),
+            duration: 600,
             ease: "outQuad",
           });
           observer.disconnect();
         }
       },
-      { threshold: 0.1 },
+      { threshold: 0.01, rootMargin: "100px 0px 50px 0px" },
     );
 
     observer.observe(el);
@@ -98,7 +138,7 @@ export function BookshelfSection() {
         <div ref={shelfRef} className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {BOOKS.map((book) => (
             <article
-              key={book.isbn}
+              key={book.title}
               className="book-card group relative border-2 border-foreground/15 bg-paper p-5 polaroid-shadow transition-all duration-300 hover:-translate-y-1 hover:border-primary"
               style={{
                 opacity: 0,
@@ -106,17 +146,7 @@ export function BookshelfSection() {
               }}
             >
               <div className="flex gap-4">
-                <div
-                  className="h-36 w-24 flex-shrink-0 overflow-hidden border border-foreground/15 shadow-sm"
-                  style={{ backgroundColor: book.tint }}
-                >
-                  <img
-                    src={`https://covers.openlibrary.org/b/isbn/${book.isbn}-M.jpg`}
-                    alt={`${book.title} by ${book.author}`}
-                    loading="lazy"
-                    className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
-                  />
-                </div>
+                <BookCover book={book} />
 
                 <div className="flex flex-1 flex-col justify-between">
                   <div>
@@ -140,7 +170,7 @@ export function BookshelfSection() {
         </div>
 
         {/* Handwritten sticky note */}
-        <ScrollReveal animation="rotateIn" delay={300} className="mt-10 flex justify-center">
+        <ScrollReveal animation="rotateIn" delay={200} className="mt-10 flex justify-center">
           <div className="inline-block rotate-1 border-t-4 border-primary bg-paper px-8 py-5 polaroid-shadow">
             <p className="font-hand text-center text-xl text-foreground">
               📚 Currently on my nightstand:{" "}

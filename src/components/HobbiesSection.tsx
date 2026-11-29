@@ -99,7 +99,7 @@ export function HobbiesSection() {
           observer.disconnect();
         }
       },
-      { threshold: 0.08 },
+      { threshold: 0.01, rootMargin: "100px 0px 50px 0px" },
     );
 
     observer.observe(el);
