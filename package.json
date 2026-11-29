@@ -1,5 +1,5 @@
 {
-  "name": "tanstack_start_ts",
+  "name": "aishwarya-scrapbook-stories",
   "private": true,
   "sideEffects": false,
   "type": "module",
@@ -50,6 +50,7 @@
     "@tanstack/react-router": "1.170.42",
     "@tanstack/react-start": "1.168.61",
     "@tanstack/router-plugin": "1.168.43",
+    "animejs": "^4.0.2",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "cmdk": "^1.1.1",
@@ -73,7 +74,6 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.32.0",
-    "@lovable.dev/vite-tanstack-config": "2.28.0",
     "@testing-library/jest-dom": "^6.6.0",
     "@testing-library/react": "^16.0.0",
     "@types/node": "^22.16.5",

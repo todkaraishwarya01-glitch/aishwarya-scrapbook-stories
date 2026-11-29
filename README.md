@@ -1,26 +1,24 @@
-# Aishwarya Scrapbook Stories
+# Aishwarya's Scrapbook Stories
 
-Implement exactly the screenshot and nothing else
+Personal portfolio of Aishwarya Todkar — built with React, TanStack Start, Tailwind CSS v4, and `anime.js`.
 
-This project was built with [Lovable](https://lovable.dev).
+## Tech Stack
 
-**Live app**: https://aishwarya-scrapbook-stories.lovable.app
+- **Framework:** React 19 + TanStack Start + Vite
+- **Styling:** Tailwind CSS v4 (`oklch` warm terracotta orange theme)
+- **Animations:** `anime.js` (v4) + `IntersectionObserver` scroll reveals
+- **Typography:** Syne, Space Grotesk, Caveat, Patrick Hand, Architects Daughter
 
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/ec01a5bc-881e-40fd-9e1b-72015035b1b6).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Local Development
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+npm install
 npm run dev
+```
+
+## Build & Test
+
+```sh
+npm run build
+npm run test
 ```

@@ -33,6 +33,8 @@
   --font-display: "Syne", sans-serif;
   --font-sans: "Space Grotesk", sans-serif;
   --font-hand: "Caveat", cursive;
+  --font-hand-alt: "Patrick Hand", cursive;
+  --font-sketch: "Architects Daughter", cursive;
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);

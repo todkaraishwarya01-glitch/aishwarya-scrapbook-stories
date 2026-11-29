@@ -1,10 +1,13 @@
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
+import { animate, stagger } from "animejs";
 
 const NAV_LINKS = [
   { id: "about", label: "About" },
   { id: "skills", label: "Skills" },
   { id: "achievements", label: "Achievements" },
+  { id: "hobbies", label: "Hobbies" },
+  { id: "bookshelf", label: "Bookshelf" },
   { id: "gallery", label: "Gallery" },
   { id: "contact", label: "Contact" },
 ];
@@ -12,6 +15,16 @@ const NAV_LINKS = [
 export function Navbar() {
   const [activeId, setActiveId] = useState<string>("home");
   const [menuOpen, setMenuOpen] = useState(false);
+
+  useEffect(() => {
+    animate(".nav-link", {
+      opacity: [0, 1],
+      translateY: [-8, 0],
+      delay: stagger(55, { start: 300 }),
+      duration: 450,
+      ease: "outQuad",
+    });
+  }, []);
 
   useEffect(() => {
     const ids = ["home", ...NAV_LINKS.map((l) => l.id)];
@@ -24,7 +37,7 @@ export function Navbar() {
           setActiveId(visible.target.id);
         }
       },
-      { rootMargin: "-30% 0px -55% 0px", threshold: [0.1, 0.4] }
+      { rootMargin: "-30% 0px -55% 0px", threshold: [0.1, 0.4] },
     );
 
     ids.forEach((id) => {
@@ -45,16 +58,17 @@ export function Navbar() {
           AISHWARYA<span className="text-primary">.</span>
         </a>
 
-        <nav className="hidden items-center gap-7 md:flex" aria-label="Main navigation">
+        <nav className="hidden items-center gap-6 md:flex" aria-label="Main navigation">
           {NAV_LINKS.map((link) => {
             const isActive = activeId === link.id;
             return (
               <a
                 key={link.id}
                 href={`#${link.id}`}
-                className={`relative text-sm font-medium tracking-wide transition-colors ${
+                className={`nav-link relative text-sm font-medium tracking-wide transition-colors ${
                   isActive ? "text-primary" : "text-foreground/75 hover:text-foreground"
                 }`}
+                style={{ opacity: 0 }}
               >
                 {link.label}
                 {isActive && (
