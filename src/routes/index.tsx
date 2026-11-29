@@ -21,7 +21,7 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: "Aishwarya Todkar — Scrapbook Stories" },
       {
         property: "og:description",
-        content: "Ideas are easy. Making them happen? That's my thing.",
+        content: "Lights on, mic check. Let's begin.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

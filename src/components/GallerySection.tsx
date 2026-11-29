@@ -9,8 +9,8 @@ import {
   type WritingEntry,
 } from "@/data/portfolio";
 
-const PHOTOS_KEY = "aishwarya_gallery_photos_v1";
-const WRITINGS_KEY = "aishwarya_gallery_writings_v1";
+const PHOTOS_KEY = "aishwarya_gallery_photos_v2";
+const WRITINGS_KEY = "aishwarya_gallery_writings_v2";
 
 export function GallerySection() {
   const [activeCat, setActiveCat] = useState<GalleryCategory | "all">("all");
@@ -399,9 +399,14 @@ export function GallerySection() {
         {/* Writing & Reading cards */}
         {showWritings && writings.length > 0 && (
           <div className={visiblePhotos.length > 0 ? "mt-10" : ""}>
-            <h3 className="font-display mb-4 text-2xl font-extrabold text-foreground">
-              Writing &amp; Reading Shelf
-            </h3>
+            <div className="mb-6 flex flex-wrap items-end justify-between gap-3 border-b border-foreground/15 pb-4">
+              <h3 className="font-display text-2xl font-extrabold text-foreground">
+                Writing &amp; Reading Shelf
+              </h3>
+              <p className="font-hand text-xl font-semibold text-primary sm:text-2xl">
+                &ldquo;I can shake off everything as I write, my sorrows disappear, my courage is reborn&rdquo;
+              </p>
+            </div>
             <div className="grid gap-6 md:grid-cols-2">
               {writings.map((entry) => (
                 <article

@@ -79,8 +79,8 @@ export function ContactSection() {
         {/* Clean editorial footer bar */}
         <div className="mt-14 flex flex-wrap items-center justify-between gap-4 border-t border-ink-foreground/15 pt-6 text-xs text-ink-foreground/60">
           <p>© 2026 Aishwarya Todkar · Electronics &amp; Computer Science Engineering, FR.CRCE</p>
-          <p className="font-hand text-lg text-primary">
-            Ideas are easy. Making them happen? That&apos;s my thing.
+          <p className="font-hand text-xl text-primary">
+            That&apos;s my story so far. The next chapter? Let&apos;s make it happen.
           </p>
         </div>
       </div>

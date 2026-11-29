@@ -120,7 +120,7 @@ export function AnimatedHeroTitle() {
 
       <p className="font-hand mt-3 inline-flex items-center gap-1.5 text-2xl font-semibold text-foreground/85 sm:text-3xl">
         <span aria-hidden="true">↳</span>{" "}
-        <BlurText text="organiser by instinct, explorer by choice" delay={900} />
+        <BlurText text="Engraving my path to build my story" delay={900} />
       </p>
     </div>
   );

@@ -50,26 +50,19 @@ export function HeroAndAbout() {
               </ScrollReveal>
             </div>
 
-            {/* Right: Tagline, intro, highlights, CTA */}
+            {/* Right: Tagline, highlights, CTA */}
             <div className="space-y-6 lg:col-span-7">
               <ScrollReveal animation="fadeLeft" delay={500}>
                 <blockquote className="font-display text-2xl font-extrabold leading-tight text-foreground sm:text-4xl">
-                  &ldquo;Ideas are easy. Making them happen?{" "}
+                  &ldquo;Lights on, mic check.{" "}
                   <span className="text-primary underline decoration-2 underline-offset-4">
-                    That&apos;s my thing.
+                    Let&apos;s begin.
                   </span>
                   &rdquo;
                 </blockquote>
               </ScrollReveal>
 
-              <ScrollReveal animation="fadeUp" delay={750}>
-                <p className="max-w-xl text-base leading-relaxed text-foreground/85 sm:text-lg">
-                  Engineering student by academics, organiser by instinct, and an explorer by choice.
-                  I enjoy bringing people together, coordinating ideas and making things happen.
-                </p>
-              </ScrollReveal>
-
-              <ScrollReveal animation="fadeUp" delay={900} staggerChildren=".hero-badge" staggerDelay={80}>
+              <ScrollReveal animation="fadeUp" delay={750} staggerChildren=".hero-badge" staggerDelay={80}>
                 <div className="flex flex-wrap gap-2.5 pt-1">
                   {HERO_HIGHLIGHTS.map((item) => (
                     <span
@@ -129,7 +122,7 @@ export function HeroAndAbout() {
           <p className="font-display text-xl font-extrabold uppercase tracking-wider sm:text-2xl">
             BRINGING PEOPLE TOGETHER <span className="text-primary">✦</span> MAKING EVENTS HAPPEN
           </p>
-          <span className="font-hand text-2xl text-primary">behind the scenes &amp; on the floor</span>
+          <span className="font-hand text-2xl text-primary">I plan it, I drive it, I love it</span>
         </div>
       </div>
 

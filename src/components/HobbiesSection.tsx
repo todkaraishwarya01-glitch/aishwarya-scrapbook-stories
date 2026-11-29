@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import { animate, stagger } from "animejs";
 import { ScrollReveal } from "./ScrollReveal";
+import { ASSETS } from "@/data/portfolio";
 
 interface HobbyItem {
   title: string;
@@ -18,8 +19,7 @@ const HOBBIES: HobbyItem[] = [
     emoji: "🥋",
     description:
       "The gentle way — where discipline meets grit. Every fall on the mat teaches you how to get back up.",
-    image:
-      "https://images.unsplash.com/photo-1555597673-b21d5c935865?w=600&h=400&fit=crop&auto=format",
+    image: ASSETS.judoBeltPresentation,
     tags: ["martial arts", "discipline", "yellow belt"],
     rotation: -2,
     span: "md:col-span-2",
@@ -28,10 +28,9 @@ const HOBBIES: HobbyItem[] = [
     title: "Trekking",
     emoji: "⛰️",
     description:
-      "Chasing sunrise ridges & muddy Sahyadri trails. The climb is always worth the summit breeze.",
-    image:
-      "https://images.unsplash.com/photo-1551632811-561732d1e306?w=600&h=400&fit=crop&auto=format",
-    tags: ["adventure", "sahyadri", "sunrise"],
+      "Chasing sunrise ridges & summit shrines like Kalsubai. The climb is always worth the summit breeze.",
+    image: ASSETS.kalsubaiTempleTrek,
+    tags: ["kalsubai peak", "sahyadri", "summit"],
     rotation: 1.5,
     span: "",
   },
@@ -39,10 +38,9 @@ const HOBBIES: HobbyItem[] = [
     title: "Sketching",
     emoji: "✏️",
     description:
-      "Graphite pencils, zentangles, and watercolours — slowing down until my head goes quiet.",
-    image:
-      "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600&h=400&fit=crop&auto=format",
-    tags: ["zentangle", "watercolour", "doodles"],
+      "Intricate motifs, zentangles, and watercolours — slowing down until my head goes quiet.",
+    image: ASSETS.peacockSketchArt,
+    tags: ["peacock art", "motifs", "ink"],
     rotation: -1,
     span: "",
   },
@@ -61,10 +59,9 @@ const HOBBIES: HobbyItem[] = [
     title: "Journaling",
     emoji: "📓",
     description:
-      "Turning half-formed thoughts into ink — reflections, sketches, and 7 AM event notes.",
-    image:
-      "https://images.unsplash.com/photo-1517842645767-c639042777db?w=600&h=400&fit=crop&auto=format",
-    tags: ["writing", "storytelling", "notes"],
+      "Turning thoughts into ink — doodles spilling out of boxes, reflections, and midnight ideas.",
+    image: ASSETS.doodleJournalBox,
+    tags: ["doodles", "aish :)", "ink"],
     rotation: -1.5,
     span: "",
   },
@@ -72,10 +69,9 @@ const HOBBIES: HobbyItem[] = [
     title: "Travelling",
     emoji: "🚂",
     description:
-      "Window seats, new towns, local stories, and saying yes before figuring out the itinerary.",
-    image:
-      "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=600&h=400&fit=crop&auto=format",
-    tags: ["exploring", "window seats", "stories"],
+      "Window seats, new towns, lake sunsets, and saying yes before figuring out the itinerary.",
+    image: ASSETS.lakeBoatsSunset,
+    tags: ["exploring", "golden hour", "shikara"],
     rotation: 1,
     span: "md:col-span-2",
   },
@@ -95,7 +91,7 @@ export function HobbiesSection() {
           animate(cards, {
             opacity: [0, 1],
             translateY: [50, 0],
-            rotate: (_target: unknown, i: number) => HOBBIES[i]?.rotation ?? 0,
+            rotate: (_target?: unknown, i?: number) => HOBBIES[i ?? 0]?.rotation ?? 0,
             delay: stagger(110, { start: 120 }),
             duration: 800,
             ease: "outBack",
