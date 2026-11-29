@@ -9,7 +9,7 @@ import {
   type WritingEntry,
 } from "@/data/portfolio";
 
-const PHOTOS_KEY = "aishwarya_gallery_photos_v2";
+const PHOTOS_KEY = "aishwarya_gallery_photos_v3";
 const WRITINGS_KEY = "aishwarya_gallery_writings_v3";
 
 export function GallerySection() {

@@ -13,6 +13,9 @@ import scienceExhibitionTrophy from "@/assets/science-exhibition-trophy.jpg";
 import zentangleSunflowers from "@/assets/zentangle-sunflowers.jpg";
 import doodleJournalBox from "@/assets/doodle-journal-box.jpg";
 import watercolorPinkBlossom from "@/assets/watercolor-pink-blossom.jpg";
+import sahyadriMountainLake from "@/assets/sahyadri-mountain-lake.jpg";
+import catDoodlesSketchbook from "@/assets/cat-doodles-sketchbook.jpg";
+import lakeSwimFloat from "@/assets/lake-swim-float.jpg";
 
 export const ASSETS = {
   profilePortrait,
@@ -30,6 +33,9 @@ export const ASSETS = {
   zentangleSunflowers,
   doodleJournalBox,
   watercolorPinkBlossom,
+  sahyadriMountainLake,
+  catDoodlesSketchbook,
+  lakeSwimFloat,
 };
 
 export const CONTACT = {
@@ -175,6 +181,22 @@ export const DEFAULT_GALLERY_PHOTOS: GalleryPhoto[] = [
     note: "Valley Ridge",
   },
   {
+    id: "trek-4",
+    category: "trekking",
+    src: sahyadriMountainLake,
+    caption:
+      "Calm dusk reflection of Sahyadri peaks on the water — quiet moments after a long trail.",
+    note: "Sahyadri Reflection",
+  },
+  {
+    id: "trek-5",
+    category: "trekking",
+    src: lakeSwimFloat,
+    caption:
+      "Floating peacefully in the lake on a sunny afternoon — cooling off and enjoying the water.",
+    note: "Lake Days",
+  },
+  {
     id: "school-1",
     category: "school",
     src: scienceExhibitionTrophy,
@@ -237,6 +259,14 @@ export const DEFAULT_GALLERY_PHOTOS: GalleryPhoto[] = [
     caption:
       "Vibrant ornamental peacock artwork — blending vivid colors, traditional motifs, and geometric patterns.",
     note: "Traditional art",
+  },
+  {
+    id: "sketch-5",
+    category: "sketches",
+    src: catDoodlesSketchbook,
+    caption:
+      "Playful hand-drawn ink doodles of cats, kittens, and whimsical patterns filling the sketchbook page.",
+    note: "Cat Doodles",
   },
 ];
 

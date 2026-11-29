@@ -181,8 +181,8 @@ export function HeroAndAbout() {
                 <ScrollReveal animation="rotateIn" delay={350}>
                   <figure className="mt-6 rotate-2 bg-paper p-2.5 polaroid-shadow transition-transform duration-300 hover:rotate-0">
                     <img
-                      src={ASSETS.trekkingMountains}
-                      alt="Sahyadri mountain trekking trail"
+                      src={ASSETS.sahyadriMountainLake}
+                      alt="Sahyadri mountain peaks and lake reflection"
                       loading="lazy"
                       width={1280}
                       height={1024}
@@ -197,8 +197,8 @@ export function HeroAndAbout() {
                 <ScrollReveal animation="rotateIn" delay={500} className="col-span-2 mx-auto w-4/5">
                   <figure className="-rotate-1 bg-paper p-2.5 polaroid-shadow transition-transform duration-300 hover:rotate-0">
                     <img
-                      src={ASSETS.sketchbookArt}
-                      alt="Pencil sketches and notebook"
+                      src={ASSETS.catDoodlesSketchbook}
+                      alt="Hand-drawn cat doodles and ink sketches in notebook"
                       loading="lazy"
                       width={1024}
                       height={1024}
