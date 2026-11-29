@@ -17,7 +17,7 @@ export function AchievementsSection() {
               A FEW PROUD MOMENTS<span className="text-primary">.</span>
             </h2>
           </div>
-          <span className="font-hand text-2xl text-primary">milestones worth framing ★</span>
+          <span className="font-hand text-2xl text-primary">{"\n"}</span>
         </div>
 
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">

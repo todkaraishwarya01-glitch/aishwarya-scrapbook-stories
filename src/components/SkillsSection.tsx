@@ -14,7 +14,7 @@ export function SkillsSection() {
             </h2>
           </div>
           <span className="font-hand text-2xl text-foreground/80">
-            people, plans &amp; calm under pressure
+            people, plans &amp; play&nbsp;
           </span>
         </div>
 

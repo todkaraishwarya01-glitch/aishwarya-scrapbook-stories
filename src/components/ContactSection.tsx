@@ -16,8 +16,7 @@ export function ContactSection() {
               <span className="text-primary">LET&apos;S MAKE IT HAPPEN.</span>
             </h2>
             <p className="max-w-md text-sm leading-relaxed text-ink-foreground/75 sm:text-base">
-              Whether it&apos;s a college club, a hackathon, an event operations team, or a new idea
-              worth building together — I&apos;d love to hear from you.
+              The moment,the energy and the vibe that I felt will be something I will cherish.People here are the real strength and I would love to be apart of this crazy gang with this crazy energy,thankyou so much for scrolling
             </p>
 
             <div className="space-y-3.5 pt-2">

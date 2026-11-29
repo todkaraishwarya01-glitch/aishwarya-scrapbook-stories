@@ -117,26 +117,29 @@ export function HeroAndAbout() {
             {/* Story columns */}
             <div className="space-y-5 text-base leading-relaxed text-foreground/85 sm:text-lg lg:col-span-7">
               <p className="text-xl font-semibold text-foreground">
-                I&apos;m a first-year engineering student who enjoys bringing people together and
-                making things happen.
+                Give me a stage and I&apos;m happy. Give me a mic and I&apos;m even happier.
               </p>
               <p>
-                From being a House Captain and organising school events to volunteering at Bit N
-                Build, I&apos;ve always enjoyed being involved in the work that happens behind the
-                scenes.
+                Give me a stage and I&apos;m happy. Give me a mic and I&apos;m even happier.
+
+
+                It started at school, where being House Captain meant leading from the front: rallying the team on sports day and running the show at Annual Day and Teachers&apos; Day. Then came the Inter-School Science Exhibition, where I was on the organising team and also stepped up with my own project, which won first place. Planning the event and standing on the winners&apos; stage in the same week was a pretty good feeling.
+
+
+                Judo keeps me grounded. I&apos;ve learned to fall, get back up and go again. Trekking and travelling keep me curious, and when things slow down, I sketch, draw, write and read. More recently, I volunteered at the Bit N Build hackathon, where I was happiest in the thick of it.
+
+
+                Today I&apos;m a first-year engineering student who says yes first and figures it out along the way. The next challenge? Bring it on.
               </p>
               <p>
-                Judo has taught me discipline and resilience, while trekking and travelling have
-                made me curious about new experiences.
+                
               </p>
               <p>
-                Outside academics and organising, I enjoy sketching, drawing, writing and reading.
+                
               </p>
               <div className="border-l-4 border-primary bg-paper p-5">
                 <p className="font-medium text-foreground">
-                  I&apos;m someone who likes exploring opportunities, taking initiative and figuring
-                  things out along the way. I&apos;m always looking for the next challenge to take
-                  on.
+                  Today I&apos;m a first-year engineering student who says yes first and figures it out along the way. The next challenge? Bring it on.
                 </p>
               </div>
             </div>

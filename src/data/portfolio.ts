@@ -44,15 +44,15 @@ export const SKILLS: SkillItem[] = [
     featured: true,
     detail: "Keeping logistics, volunteers, and moving parts aligned so teams can focus.",
   },
-  { name: "Team Coordination", detail: "Connecting people and keeping everyone in the loop." },
-  { name: "Leadership", detail: "Stepping up, taking ownership, and backing the team." },
+  { name: "Getting everyone on the same page ", detail: "Connecting people and keeping everyone in the loop." },
+  { name: "", detail: "Stepping up, taking ownership, and backing the team." },
   { name: "Public Speaking", detail: "Clear announcements and confident stage presence." },
   { name: "Communication", detail: "Bridging students, faculty, and participants effortlessly." },
-  { name: "On-ground Management", detail: "Calm, hands-on coordination when the room gets busy." },
+  { name: "Boots on the ground ", detail: "Calm, hands-on coordination when the room gets busy." },
   { name: "Problem-solving Under Pressure", detail: "Quick thinking when live plans shift." },
   { name: "Adaptability", detail: "Comfortable jumping into new roles and unfamiliar setups." },
   { name: "Creative Thinking", detail: "Fresh angles for themes, layouts, and experiences." },
-  { name: "Writing", detail: "Clear copy, reflections, and storytelling." },
+  { name: "Turning thoughts into ink", detail: "Clear copy, reflections, and storytelling." },
 ];
 
 export const ACHIEVEMENTS = [
@@ -68,8 +68,8 @@ export const ACHIEVEMENTS = [
   },
   {
     number: "03",
-    title: "Organising Team",
-    subtitle: "Inter-School H-Ward Science Exhibition",
+    title: "Inter-school H-ward competition ",
+    subtitle: "Organising team",
   },
   {
     number: "04",
