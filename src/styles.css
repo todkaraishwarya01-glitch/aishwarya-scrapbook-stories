@@ -30,6 +30,9 @@
  */
 
 @theme inline {
+  --font-display: "Syne", sans-serif;
+  --font-sans: "Space Grotesk", sans-serif;
+  --font-hand: "Caveat", cursive;
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -56,6 +59,10 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
+  --color-ink: var(--ink);
+  --color-ink-foreground: var(--ink-foreground);
+  --color-terracotta: var(--terracotta);
+  --color-paper: var(--paper);
   --color-ring-offset-background: var(--background);
   --color-chart-1: var(--chart-1);
   --color-chart-2: var(--chart-2);
@@ -73,26 +80,30 @@
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.129 0.042 264.695);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.129 0.042 264.695);
-  --primary: oklch(0.208 0.042 265.755);
-  --primary-foreground: oklch(0.984 0.003 247.858);
-  --secondary: oklch(0.968 0.007 247.896);
-  --secondary-foreground: oklch(0.208 0.042 265.755);
-  --muted: oklch(0.968 0.007 247.896);
-  --muted-foreground: oklch(0.554 0.046 257.417);
-  --accent: oklch(0.968 0.007 247.896);
-  --accent-foreground: oklch(0.208 0.042 265.755);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.929 0.013 255.508);
-  --input: oklch(0.929 0.013 255.508);
-  --ring: oklch(0.704 0.04 256.788);
+  --radius: 0.5rem;
+  --background: oklch(0.955 0.016 78);
+  --foreground: oklch(0.145 0.012 55);
+  --card: oklch(0.988 0.007 80);
+  --card-foreground: oklch(0.145 0.012 55);
+  --popover: oklch(0.988 0.007 80);
+  --popover-foreground: oklch(0.145 0.012 55);
+  --primary: oklch(0.595 0.168 35);
+  --primary-foreground: oklch(0.988 0.007 80);
+  --secondary: oklch(0.918 0.022 76);
+  --secondary-foreground: oklch(0.145 0.012 55);
+  --muted: oklch(0.905 0.02 75);
+  --muted-foreground: oklch(0.42 0.016 55);
+  --accent: oklch(0.918 0.028 65);
+  --accent-foreground: oklch(0.145 0.012 55);
+  --destructive: oklch(0.55 0.22 27);
+  --destructive-foreground: oklch(0.988 0.007 80);
+  --border: oklch(0.84 0.02 72);
+  --input: oklch(0.84 0.02 72);
+  --ring: oklch(0.595 0.168 35);
+  --ink: oklch(0.14 0.01 55);
+  --ink-foreground: oklch(0.965 0.012 78);
+  --terracotta: oklch(0.595 0.168 35);
+  --paper: oklch(0.988 0.007 80);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -145,6 +156,10 @@
 }
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
   * {
     border-color: var(--color-border);
   }
@@ -152,5 +167,45 @@
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
+    font-family: var(--font-sans);
   }
+}
+
+@utility paper-grid {
+  background-image:
+    linear-gradient(to right, oklch(0.145 0.012 55 / 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, oklch(0.145 0.012 55 / 0.06) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+@utility font-display {
+  font-family: var(--font-display);
+}
+
+@utility font-hand {
+  font-family: var(--font-hand);
+}
+
+@utility polaroid-shadow {
+  box-shadow:
+    0 12px 28px -10px oklch(0.145 0.012 55 / 0.2),
+    0 2px 6px -1px oklch(0.145 0.012 55 / 0.08);
+}
+
+@utility torn-edge-top {
+  clip-path: polygon(
+    0% 18px, 4% 6px, 9% 16px, 15% 4px, 21% 15px, 27% 5px, 34% 17px,
+    41% 6px, 48% 14px, 54% 3px, 61% 16px, 68% 5px, 75% 15px,
+    82% 4px, 89% 16px, 95% 6px, 100% 14px, 100% 100%, 0% 100%
+  );
+}
+
+@utility torn-edge-bottom {
+  clip-path: polygon(
+    0% 0%, 100% 0%, 100% calc(100% - 14px), 95% calc(100% - 4px), 89% calc(100% - 16px),
+    82% calc(100% - 6px), 75% calc(100% - 15px), 68% calc(100% - 4px), 61% calc(100% - 17px),
+    54% calc(100% - 5px), 47% calc(100% - 15px), 40% calc(100% - 6px), 33% calc(100% - 16px),
+    26% calc(100% - 4px), 19% calc(100% - 15px), 12% calc(100% - 5px), 5% calc(100% - 16px),
+    0% calc(100% - 8px)
+  );
 }
