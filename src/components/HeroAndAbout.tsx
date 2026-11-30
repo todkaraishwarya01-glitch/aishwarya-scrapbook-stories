@@ -117,12 +117,11 @@ export function HeroAndAbout() {
       </section>
 
       {/* Torn-paper black editorial contrast band */}
-      <div className="torn-edge-top torn-edge-bottom bg-ink py-10 text-ink-foreground sm:py-12">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 sm:px-6">
-          <p className="font-display text-xl font-extrabold uppercase tracking-wider sm:text-2xl">
-            BRINGING PEOPLE TOGETHER <span className="text-primary">✦</span> MAKING EVENTS HAPPEN
-          </p>
-          <span className="font-hand text-2xl text-primary">I plan it, I drive it, I love it</span>
+      <div className="torn-edge-top torn-edge-bottom bg-ink py-8 text-ink-foreground sm:py-10">
+        <div className="mx-auto flex max-w-6xl items-center justify-center px-4 text-center sm:px-6">
+          <span className="font-hand text-2xl font-semibold text-primary sm:text-3xl">
+            I plan it, I drive it, I love it
+          </span>
         </div>
       </div>
 
