@@ -349,50 +349,35 @@ export function GallerySection() {
         {/* Pinterest-style masonry photo grid */}
         {visiblePhotos.length > 0 && (
           <div className="columns-1 gap-6 space-y-6 sm:columns-2 lg:columns-3">
-            {visiblePhotos.map((photo) => {
-              const catLabel =
-                GALLERY_CATEGORIES.find((c) => c.id === photo.category)?.label ?? photo.category;
-              return (
-                <figure
-                  key={photo.id}
-                  className="group relative break-inside-avoid border border-foreground/15 bg-background p-3 polaroid-shadow transition-transform duration-300 hover:-translate-y-1"
+            {visiblePhotos.map((photo) => (
+              <figure
+                key={photo.id}
+                className="group relative break-inside-avoid border border-foreground/15 bg-background p-2.5 polaroid-shadow transition-transform duration-300 hover:-translate-y-1"
+              >
+                <button
+                  type="button"
+                  onClick={() => setLightboxPhoto(photo)}
+                  className="block w-full overflow-hidden text-left"
                 >
+                  <img
+                    src={photo.src}
+                    alt={photo.caption}
+                    loading="lazy"
+                    className="w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                </button>
+                {photo.custom && (
                   <button
                     type="button"
-                    onClick={() => setLightboxPhoto(photo)}
-                    className="block w-full overflow-hidden text-left"
+                    onClick={() => persistPhotos(photos.filter((p) => p.id !== photo.id))}
+                    aria-label="Remove photo"
+                    className="absolute top-4 right-4 rounded-full bg-ink/80 p-1.5 text-ink-foreground opacity-0 transition-opacity group-hover:opacity-100"
                   >
-                    <img
-                      src={photo.src}
-                      alt={photo.caption}
-                      loading="lazy"
-                      className="w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                    />
+                    <Trash2 className="h-3.5 w-3.5" />
                   </button>
-                  <figcaption className="mt-3 space-y-1">
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="text-[11px] font-bold uppercase tracking-widest text-primary">
-                        {catLabel}
-                      </span>
-                      {photo.note && (
-                        <span className="font-hand text-lg text-muted-foreground">{photo.note}</span>
-                      )}
-                    </div>
-                    <p className="text-sm leading-relaxed text-foreground/90">{photo.caption}</p>
-                  </figcaption>
-                  {photo.custom && (
-                    <button
-                      type="button"
-                      onClick={() => persistPhotos(photos.filter((p) => p.id !== photo.id))}
-                      aria-label="Remove photo"
-                      className="absolute top-5 right-5 rounded-full bg-ink/80 p-1.5 text-ink-foreground opacity-0 transition-opacity group-hover:opacity-100"
-                    >
-                      <Trash2 className="h-3.5 w-3.5" />
-                    </button>
-                  )}
-                </figure>
-              );
-            })}
+                )}
+              </figure>
+            ))}
           </div>
         )}
 
