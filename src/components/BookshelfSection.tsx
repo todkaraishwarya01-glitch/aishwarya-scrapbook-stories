@@ -19,6 +19,8 @@ const BOOKS: BookItem[] = [
     isbn: "9780735211292",
     note: "Changed how I think about small daily 1% improvements ✨",
     tint: "oklch(0.92 0.05 70)",
+    coverUrl:
+      "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?w=400&h=600&fit=crop&auto=format",
   },
   {
     title: "India 2020",
@@ -26,7 +28,8 @@ const BOOKS: BookItem[] = [
     isbn: "9780140280838",
     note: "Ignited my passion for engineering, purpose & building the future 🇮🇳",
     tint: "oklch(0.90 0.05 45)",
-    coverUrl: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=300&h=450&fit=crop",
+    coverUrl:
+      "https://images.unsplash.com/photo-1532375810709-75b1da00537c?w=400&h=600&fit=crop&auto=format",
   },
   {
     title: "The Diary of a Young Girl",
@@ -34,6 +37,8 @@ const BOOKS: BookItem[] = [
     isbn: "9780553296983",
     note: "“I can shake off everything as I write, my sorrows disappear, my courage is reborn” 🕊️",
     tint: "oklch(0.91 0.04 150)",
+    coverUrl:
+      "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=400&h=600&fit=crop&auto=format",
   },
   {
     title: "The Wonderful Wizard of Oz",
@@ -41,7 +46,8 @@ const BOOKS: BookItem[] = [
     isbn: "9780064400053",
     note: "A timeless tale of courage, heart & finding your way home 🌈",
     tint: "oklch(0.92 0.06 90)",
-    coverUrl: "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=300&h=450&fit=crop",
+    coverUrl:
+      "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=400&h=600&fit=crop&auto=format",
   },
   {
     title: "One by One",
@@ -49,7 +55,8 @@ const BOOKS: BookItem[] = [
     isbn: "9781728296210",
     note: "A pulse-pounding, stay-up-all-night psychological thriller 🌲",
     tint: "oklch(0.89 0.04 28)",
-    coverUrl: "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=300&h=450&fit=crop",
+    coverUrl:
+      "https://images.unsplash.com/photo-1448375240586-882707db888b?w=400&h=600&fit=crop&auto=format",
   },
 ];
 
